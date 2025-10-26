@@ -1,0 +1,35 @@
+{
+    "codec" : "hevc",
+    "bitrate" : "10M",
+    "fps" :30,
+    "initqp" : 32,
+    "idrperiod" : 150,
+    "constqp" : "30,30,30",
+    "qmin" : 32,
+    "qmax" : 40,
+    "gop" : 30,
+    "tuning_info" : "high_quality",
+    "preset" : "P4",
+    "maxbitrate" : 10e3,
+    "vbvinit" : 10e4,
+    "vbvbufsize" : 10e4,
+    "rc": "cbr",
+    "multipass" : "fullres",
+    "bf" : 5,
+    "max_res" : [3860, 2160],
+    "temporalaq": 1,
+    "lookahead" : 3,
+    "aq" : 10,
+    "ldkfs" : true,
+    "colorspace" : "bt601",
+
+    "timinginfo" : {
+       "num_unit_in_ticks": 1000,
+       "timescale":10e6
+    },
+    "slice" : {
+       "mode" :  1,
+       "data": 2
+    },
+    "repeatspspps" : 1
+}
